@@ -1,7 +1,7 @@
 package feelique_web.demo.rest.controller;
 
-import htw.webtech.Feelique.business.service.MoodEntryService;
-import htw.webtech.Feelique.rest.model.MoodEntry;
+import feelique_web.demo.business.service.MoodEntryService;
+import feelique_web.demo.rest.model.MoodEntry;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RestController;
 
